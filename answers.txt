@@ -1,0 +1,12 @@
+Assignment 2 - omar abdelazim 24100595
+
+
+1-Explain what is the job of the Linker. 
+
+the linker combines multible compiled files together as one program 
+
+ 2-Explain what is the job of the Loade 
+
+the loadr loads the program and its libraries into the memory so it can run 
+
+ 
